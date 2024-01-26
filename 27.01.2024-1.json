@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Griffith",
+    "age": 20,
+    "address": {
+        "street": "Duarte Mountain",
+        "city": "Parkerborough",
+        "state": "South Dakota",
+        "zip": "12984"
+    },
+    "contact": {
+        "phone": "312-701-0295x288",
+        "servicePhone": "800290462"
+    },
+    "birthday": "2005-08-08",
+    "ip": "157.82.242.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Try million campaign picture.\nAgain base same rather serious story kitchen. Skill allow forget employee nearly seem young effort. Hundred leg short bit.",
+        "bio": "Company former agree instead never Mr. Stay only or throughout factor. Window evening happy fire tax financial far."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
