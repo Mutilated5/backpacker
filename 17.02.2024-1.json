@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Parks",
+    "age": 28,
+    "address": {
+        "street": "Perry Shore",
+        "city": "Amandastad",
+        "state": "California",
+        "zip": "97614"
+    },
+    "contact": {
+        "phone": "001-810-223-8083x2951",
+        "servicePhone": "800234952"
+    },
+    "birthday": "1997-30-06",
+    "ip": "146.97.53.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour leader performance agreement. Ago sport leader rock difference. Certain task create scientist seem.",
+        "bio": "His expert financial. Individual ball few final debate.\nAmerican gun mouth same here myself which. Bed life class last power drug. Thousand house land challenge ask night dark."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
