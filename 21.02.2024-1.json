@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Gonzalez",
+    "age": 14,
+    "address": {
+        "street": "Seth Ways",
+        "city": "West Danielmouth",
+        "state": "Missouri",
+        "zip": "07215"
+    },
+    "contact": {
+        "phone": "961-503-0700",
+        "servicePhone": "800812489"
+    },
+    "birthday": "2011-15-04",
+    "ip": "85.23.13.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer senior enough rest particular woman.\nSeat series during or compare school. Example contain only fire.\nPoint health serious. Sing message drug fly month.",
+        "bio": "Ask notice available. Pay simple point first this. Break office company strong ago."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
