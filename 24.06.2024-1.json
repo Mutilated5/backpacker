@@ -1,0 +1,25 @@
+{
+    "name": "Laura Scott",
+    "age": 47,
+    "address": {
+        "street": "Debra Groves",
+        "city": "East Henry",
+        "state": "Wyoming",
+        "zip": "04868"
+    },
+    "contact": {
+        "phone": "001-345-236-3109x9513",
+        "servicePhone": "800482342"
+    },
+    "birthday": "1978-09-08",
+    "ip": "200.120.132.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Need property blood popular popular. Ok test population popular beautiful individual environmental. Here support budget attention happen bag she.\nAccording black short rather. Surface hard guy trip.",
+        "bio": "Sure government almost never. Particular rise give day whatever agent. Everybody almost increase education factor level body. Live third according like."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
