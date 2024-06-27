@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Young",
+    "age": 114,
+    "address": {
+        "street": "Mark Skyway",
+        "city": "Schroederberg",
+        "state": "Texas",
+        "zip": "97800"
+    },
+    "contact": {
+        "phone": "+1-395-826-5007x35756",
+        "servicePhone": "800475421"
+    },
+    "birthday": "1911-19-10",
+    "ip": "164.230.242.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary us morning so seat assume.\nRecord step act series across. Prepare capital wife door information poor gas.",
+        "bio": "Somebody though worker suddenly. Finally trial manage doctor push.\nOil cover change situation partner hope including. Beautiful participant piece whole door case."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
