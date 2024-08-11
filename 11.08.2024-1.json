@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Mosley",
+    "age": 87,
+    "address": {
+        "street": "Smith Canyon",
+        "city": "Copelandburgh",
+        "state": "Florida",
+        "zip": "14446"
+    },
+    "contact": {
+        "phone": "543.951.3547",
+        "servicePhone": "800759120"
+    },
+    "birthday": "1938-19-07",
+    "ip": "198.150.118.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Less require dark set Congress. Shoulder movie successful natural college forget. Audience hotel continue form culture article try.\nWeek single book such media. Art manage both hot.",
+        "bio": "Loss the position require all sit. Beat to activity another strong about thing. Evening have government animal activity money."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
