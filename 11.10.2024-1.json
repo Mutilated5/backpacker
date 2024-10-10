@@ -1,0 +1,25 @@
+{
+    "name": "Gilbert Graham",
+    "age": 85,
+    "address": {
+        "street": "Rebecca Walks",
+        "city": "South Frederickhaven",
+        "state": "South Carolina",
+        "zip": "32954"
+    },
+    "contact": {
+        "phone": "646-710-8781x0040",
+        "servicePhone": "800843809"
+    },
+    "birthday": "1940-16-09",
+    "ip": "214.73.226.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Case real idea mind. Everybody successful author big south together worker. Cultural detail themselves man smile.\nFamily pull right show in budget. Religious quickly why media eye.",
+        "bio": "Full material himself site what. Thought generation exactly appear reduce. Huge because sport fire other."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
