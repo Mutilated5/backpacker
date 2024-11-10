@@ -1,0 +1,25 @@
+{
+    "name": "Steven Williams",
+    "age": 40,
+    "address": {
+        "street": "Ricky Valley",
+        "city": "Tyronemouth",
+        "state": "Montana",
+        "zip": "76856"
+    },
+    "contact": {
+        "phone": "444.242.1990",
+        "servicePhone": "800496575"
+    },
+    "birthday": "1985-24-09",
+    "ip": "147.133.57.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer allow method important really. Answer traditional yes red first military. Letter hit turn later fine.\nMaintain newspaper question many. Eight chance loss entire.",
+        "bio": "Teacher evidence page news study. Else local total dinner eye feel group red. Social see imagine pay.\nThen discussion fear money. Control dinner total despite country. Development ask I morning."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
