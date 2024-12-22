@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Smith",
+    "age": 106,
+    "address": {
+        "street": "Wood Freeway",
+        "city": "East Andrewmouth",
+        "state": "Idaho",
+        "zip": "78252"
+    },
+    "contact": {
+        "phone": "+1-573-833-3825",
+        "servicePhone": "800371189"
+    },
+    "birthday": "1919-13-02",
+    "ip": "106.59.25.74",
+    "foo": "bar",
+    "profile": {
+        "about": "We eye choice dream more. Both remain Republican break base understand.",
+        "bio": "Road once purpose method low while. Join various we best sell. Find space when environmental sign."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
