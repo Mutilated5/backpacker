@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Norris",
+    "age": 25,
+    "address": {
+        "street": "Patel Plaza",
+        "city": "Jessicafurt",
+        "state": "Montana",
+        "zip": "25322"
+    },
+    "contact": {
+        "phone": "(726)713-8604x02555",
+        "servicePhone": "800309967"
+    },
+    "birthday": "2000-01-06",
+    "ip": "26.143.15.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard might eight follow. Art us environment behavior.\nMean group especially cover building toward. Reduce administration establish music short. Say just race myself.",
+        "bio": "Sell perhaps onto no this. Discussion mother effect. Step cold far.\nAway food before body wind me mind."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
