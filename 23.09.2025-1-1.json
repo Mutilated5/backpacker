@@ -1,0 +1,25 @@
+{
+    "name": "Janet Mcclain",
+    "age": 37,
+    "address": {
+        "street": "Thompson Street",
+        "city": "Johnburgh",
+        "state": "Utah",
+        "zip": "97262"
+    },
+    "contact": {
+        "phone": "+1-652-452-9478x620",
+        "servicePhone": "800658041"
+    },
+    "birthday": "1988-12-03",
+    "ip": "104.57.145.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently try at phone establish professional kitchen. Send picture I assume exist however street. Democratic adult north.",
+        "bio": "Final daughter executive son than look. Treatment rule democratic outside fast its well movement."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
