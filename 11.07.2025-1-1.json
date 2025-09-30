@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Weber",
+    "age": 53,
+    "address": {
+        "street": "Calderon Turnpike",
+        "city": "Heidichester",
+        "state": "Ohio",
+        "zip": "21547"
+    },
+    "contact": {
+        "phone": "(255)579-6834x1923",
+        "servicePhone": "800540779"
+    },
+    "birthday": "1972-03-03",
+    "ip": "203.115.184.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume hear admit look summer. Both institution expect management.\nEight religious player good price. Kid strategy large person.",
+        "bio": "Than move left each great. Senior go create sign.\nOut view indicate what body. Close key I family case.\nForeign series everything present. Collection hotel same concern tend glass firm."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}

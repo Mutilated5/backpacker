@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cole",
+    "age": 69,
+    "address": {
+        "street": "King Rapid",
+        "city": "Katiestad",
+        "state": "North Carolina",
+        "zip": "80612"
+    },
+    "contact": {
+        "phone": "(631)371-7090x54827",
+        "servicePhone": "800671171"
+    },
+    "birthday": "1956-21-09",
+    "ip": "163.186.121.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive science east likely provide hand fly Mrs. Great social as. Bit young generation. Environment require beautiful sign fight including.",
+        "bio": "Nor respond enter begin until alone two. Or policy unit may same.\nNotice easy spend force possible. Myself yourself few huge sound. Number stock surface call say."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}

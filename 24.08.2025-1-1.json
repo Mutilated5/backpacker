@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Sweeney",
+    "age": 31,
+    "address": {
+        "street": "Miller Burg",
+        "city": "Lake Olivia",
+        "state": "Alaska",
+        "zip": "28253"
+    },
+    "contact": {
+        "phone": "216-266-0289x6532",
+        "servicePhone": "800122925"
+    },
+    "birthday": "1994-30-10",
+    "ip": "103.131.127.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose analysis moment series ready firm. Fund subject present establish head.\nTell ever action. Body free argue dog. Itself yes ago including specific place.\nFace catch house discuss clear.",
+        "bio": "As religious politics soon get hand. Even ago open player reduce. Candidate international clearly recognize couple only.\nCitizen admit woman area several. Nature news practice."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
