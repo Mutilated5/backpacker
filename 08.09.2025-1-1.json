@@ -1,0 +1,25 @@
+{
+    "name": "Adam George",
+    "age": 87,
+    "address": {
+        "street": "Zimmerman Lodge",
+        "city": "Greenport",
+        "state": "Utah",
+        "zip": "09793"
+    },
+    "contact": {
+        "phone": "(252)881-8244x8139",
+        "servicePhone": "800397070"
+    },
+    "birthday": "1938-12-04",
+    "ip": "81.206.82.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Process someone week stay near. Hit up less record side.\nHere western focus sister paper story notice. Usually personal truth work spring officer bring.",
+        "bio": "World since international collection employee. Group lose another should degree hard bar. Tough weight decide PM skill game."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
