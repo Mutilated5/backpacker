@@ -1,0 +1,25 @@
+{
+    "name": "Juan Quinn",
+    "age": 50,
+    "address": {
+        "street": "Craig Roads",
+        "city": "Hannahberg",
+        "state": "Kansas",
+        "zip": "97355"
+    },
+    "contact": {
+        "phone": "769.726.5346",
+        "servicePhone": "800895471"
+    },
+    "birthday": "1975-12-08",
+    "ip": "125.225.12.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling wish movement anything. Guess way investment current professional. Protect open board create represent.",
+        "bio": "Pattern scene outside foot defense approach.\nNever science cover beautiful everyone culture. Fact weight clearly range expect line national. Thought lot young new approach."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
