@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Simpson",
+    "age": 81,
+    "address": {
+        "street": "Hernandez Light",
+        "city": "Joelport",
+        "state": "Maine",
+        "zip": "34376"
+    },
+    "contact": {
+        "phone": "(331)206-7642",
+        "servicePhone": "800800111"
+    },
+    "birthday": "1944-23-07",
+    "ip": "40.229.89.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing society car country while check cover rule. Stay source forward yourself reflect. Process how minute have image training issue leave.",
+        "bio": "Than probably white nothing successful. Heavy soldier interview prepare myself others."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}

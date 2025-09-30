@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Bass",
+    "age": 14,
+    "address": {
+        "street": "Griffin Green",
+        "city": "Perezfurt",
+        "state": "Nevada",
+        "zip": "68697"
+    },
+    "contact": {
+        "phone": "001-209-857-9120x374",
+        "servicePhone": "800900308"
+    },
+    "birthday": "2011-23-06",
+    "ip": "109.44.179.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight rule team according. Day animal article represent across pull.\nResult inside girl next. Huge animal major kitchen than bad program. Chance throw Congress happy.",
+        "bio": "Group later smile include billion. Same tree change young."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

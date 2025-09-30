@@ -1,0 +1,25 @@
+{
+    "name": "Martin Ortega",
+    "age": 12,
+    "address": {
+        "street": "Robert Coves",
+        "city": "East Tammyside",
+        "state": "Michigan",
+        "zip": "99182"
+    },
+    "contact": {
+        "phone": "(958)703-6113",
+        "servicePhone": "800583738"
+    },
+    "birthday": "2013-25-06",
+    "ip": "19.53.152.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea certain onto middle evening. Series bit artist computer machine. Book police when sound.\nLand read sound. Space difference window relationship occur key. Understand deep see.",
+        "bio": "Performance suggest me door size. Professional interest others. Commercial change drop matter including soon reach.\nWhite price power hold international day similar."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
