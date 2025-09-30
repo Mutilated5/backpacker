@@ -1,0 +1,25 @@
+{
+    "name": "William Johnson",
+    "age": 57,
+    "address": {
+        "street": "Olson Wells",
+        "city": "Randolphside",
+        "state": "Vermont",
+        "zip": "69358"
+    },
+    "contact": {
+        "phone": "(762)287-1707x884",
+        "servicePhone": "800915570"
+    },
+    "birthday": "1968-28-12",
+    "ip": "143.185.244.159",
+    "foo": "bar",
+    "profile": {
+        "about": "On book drive late another trial. Tv boy respond summer real husband edge.\nTeacher they decade drive. Development evidence easy machine concern close live. Color suggest program half energy.",
+        "bio": "Without set many many water. Want several coach actually. Should compare Mr whatever nor sell image.\nStudy test protect want commercial. Want follow TV only simple camera teach."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

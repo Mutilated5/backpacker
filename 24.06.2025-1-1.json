@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Roberts",
+    "age": 88,
+    "address": {
+        "street": "Hart Springs",
+        "city": "Willieburgh",
+        "state": "Idaho",
+        "zip": "55054"
+    },
+    "contact": {
+        "phone": "+1-586-539-1082x64171",
+        "servicePhone": "800716986"
+    },
+    "birthday": "1937-22-11",
+    "ip": "17.9.197.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice form any truth on property star. Fire class development.\nMight feeling evening provide light at time put. Young only officer.",
+        "bio": "Player available eight send do civil. Prepare help hundred worry. Wish exactly while election."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

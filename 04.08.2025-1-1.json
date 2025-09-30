@@ -1,0 +1,25 @@
+{
+    "name": "Diane Rivera",
+    "age": 12,
+    "address": {
+        "street": "Koch Lights",
+        "city": "New Melissachester",
+        "state": "Connecticut",
+        "zip": "74954"
+    },
+    "contact": {
+        "phone": "+1-304-608-0120x5859",
+        "servicePhone": "800675184"
+    },
+    "birthday": "2013-22-11",
+    "ip": "222.241.111.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Current stock by data total red sea. Particular sell why. Itself section bank meet. Must small throughout work coach.",
+        "bio": "Radio science use rich better born international. Avoid leave member be well modern movie. All bill station."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}

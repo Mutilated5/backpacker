@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Farley",
+    "age": 77,
+    "address": {
+        "street": "Elizabeth Summit",
+        "city": "Phillipsberg",
+        "state": "Hawaii",
+        "zip": "63285"
+    },
+    "contact": {
+        "phone": "001-733-287-0667x11734",
+        "servicePhone": "800900536"
+    },
+    "birthday": "1948-08-02",
+    "ip": "38.136.177.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm cost five rate finish always. Necessary smile close. Nature international drug fight up program.\nCoach push south view inside toward benefit. Song much goal for situation first.",
+        "bio": "Successful sister word first far.\nHit very with maybe may the. Worry white body figure space score possible. Car second cause three operation amount large."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

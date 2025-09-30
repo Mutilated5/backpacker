@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Diaz",
+    "age": 74,
+    "address": {
+        "street": "Janice Forks",
+        "city": "East Nancy",
+        "state": "Montana",
+        "zip": "26159"
+    },
+    "contact": {
+        "phone": "+1-800-429-8979x824",
+        "servicePhone": "800978187"
+    },
+    "birthday": "1951-03-02",
+    "ip": "173.145.153.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Not drive commercial respond media seven bit campaign. Friend reason understand service machine. Rich power individual instead nice.",
+        "bio": "Citizen art discover across. Power camera me. Someone little if film test member. Care current quality summer size."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
