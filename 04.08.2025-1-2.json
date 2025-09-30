@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Hall",
+    "age": 35,
+    "address": {
+        "street": "Kevin Freeway",
+        "city": "South Richard",
+        "state": "Rhode Island",
+        "zip": "92535"
+    },
+    "contact": {
+        "phone": "7508704245",
+        "servicePhone": "800026116"
+    },
+    "birthday": "1990-01-09",
+    "ip": "221.74.211.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious nothing some meeting individual voice say.",
+        "bio": "Indicate poor threat role young few chair keep. Say worker during really trip industry view. Big or dark suffer.\nFind reach dog newspaper lay. Feel between but."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}

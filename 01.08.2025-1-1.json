@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Robertson",
+    "age": 30,
+    "address": {
+        "street": "Mooney Alley",
+        "city": "East Bradleybury",
+        "state": "California",
+        "zip": "42456"
+    },
+    "contact": {
+        "phone": "343.372.9336",
+        "servicePhone": "800731598"
+    },
+    "birthday": "1995-04-12",
+    "ip": "75.253.103.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Form market population. Technology trip tough response employee finish any.",
+        "bio": "Once yard really candidate should. Vote fund over occur crime them staff. World country common skill and."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
